@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Ultimate AdBlock</title>
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { color: #007bff; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #2c3e50; margin-top: 30px; }
+        h3 { color: #444; margin-top: 20px; }
+        .update-date { color: #666; font-style: italic; margin-bottom: 30px; }
+        .highlight { background-color: #e8f5e9; padding: 15px; border-left: 5px solid #4caf50; margin: 20px 0; border-radius: 4px; }
+        a { color: #007bff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <h1>Privacy Policy</h1>
+    <p class="update-date">Last Updated: December 10, 2025</p>
+
+    <p>This Privacy Policy describes how <strong>Ultimate AdBlock</strong> ("we", "us", or "our") handles your data. We are committed to protecting your privacy and ensuring you have complete control over your online experience.</p>
+
+    <div class="highlight">
+        <strong>⚡ Summary:</strong> We do NOT collect, store, or sell your browsing history. All ad-blocking processing happens locally on your device.
+    </div>
+
+    <h2>1. Data Collection and Usage</h2>
+    <p>We believe in data minimization. Here is exactly what we store and why:</p>
+
+    <h3>A. Local Storage (On Your Device)</h3>
+    <p>We store your preferences locally within your browser using the <code>chrome.storage</code> API. This data never leaves your device unless you choose to sync it via your Google account.</p>
+    <ul>
+        <li><strong>Settings:</strong> Your toggle preferences (e.g., Ad Blocking ON/OFF, Parental Control PIN).</li>
+        <li><strong>Statistics:</strong> The total count of ads and trackers blocked.</li>
+        <li><strong>Installation Date:</strong> Used to calculate your free trial status.</li>
+    </ul>
+
+    <h3>B. License Verification</h3>
+    <p>If you purchase a Pro license, we verify your key using the <strong>Gumroad API</strong>.</p>
+    <ul>
+        <li><strong>What is sent:</strong> Your license key and product ID.</li>
+        <li><strong>What is received:</strong> A valid/invalid status and subscription status.</li>
+        <li><strong>Retention:</strong> We do not store your payment information (credit cards, etc.). All payments are handled securely by Gumroad.</li>
+    </ul>
+
+    <h2>2. Permissions We Use</h2>
+    <p>Our extension requires specific permissions to function. Here is why we need them:</p>
+    <ul>
+        <li><strong><code>declarativeNetRequest</code> & <code>declarativeNetRequestWithHostAccess</code>:</strong> Required to block ads and tracking scripts before they load. This is the standard, privacy-preserving method for modern ad blockers.</li>
+        <li><strong><code>scripting</code>:</strong> Used to cosmetically remove leftover ad spaces (white boxes) on webpages.</li>
+        <li><strong><code>storage</code>:</strong> Used to save your settings and license status locally.</li>
+        <li><strong><code>alarms</code>:</strong> Used to periodically check for updates to our blocklists (Malware & Parental Control lists) from our GitHub repository.</li>
+        <li><strong><code>contextMenus</code>:</strong> Allows you to right-click and use the "Block Element" feature.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>We use the following trusted third-party services:</p>
+    <ul>
+        <li><strong>Gumroad:</strong> Used for license validation and payment processing. <a href="https://gumroad.com/privacy" target="_blank">Gumroad Privacy Policy</a>.</li>
+        <li><strong>GitHub:</strong> We fetch the latest ad-blocking and malware rulesets from a public GitHub repository. This is a read-only action; no user data is sent to GitHub.</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Our extension includes a "Parental Control" feature designed for parents to restrict content. We do not knowingly collect any personal information from children under the age of 13. The Parental Control PIN is stored locally on the device and is not transmitted to our servers.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this policy to reflect changes in our extension. If we make significant changes, we will notify users through an extension update notification.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:YOUR_EMAIL_HERE">planetgames987@gmail.com</a></p>
+
+</body>
+</html>
